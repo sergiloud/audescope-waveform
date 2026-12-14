@@ -1,0 +1,18 @@
+AudeScope
+Copyright (C) 2026 Audesign
+
+This product is a fork of Prism (https://github.com/Boof2015/prism),
+Copyright (C) the Prism authors (Boof2015 / novaml.ai), licensed under the
+GNU General Public License, version 3.0 (GPL-3.0-only).
+
+AudeScope is likewise licensed under GPL-3.0-only. In the source archive, see:
+  - LICENSE                 full GNU GPL v3.0 text
+  - docs/CHANGES.md          summary of modifications made by Audesign
+  - docs/THIRD_PARTY_NOTICES.md  third-party components and their licenses
+
+The packaged desktop app includes LICENSE-AudeScope and
+THIRD_PARTY_NOTICES.md alongside this notice. The source archive contains
+the modification history and the sources used to build the app and plugins.
+
+The "Prism" name and the original project's branding belong to their
+respective authors and are not used to endorse or promote AudeScope.

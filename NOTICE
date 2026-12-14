@@ -1,0 +1,7 @@
+AudeScope Waveform Engine — review source extract
+The native analyzer source is from AudeScope, Copyright (C) 2026 Audesign,
+a fork of Prism (https://github.com/Boof2015/prism), Copyright (C) the
+Prism authors (Boof2015 / novaml.ai). License: GPL-3.0-only.
+Original AudeScope attribution is preserved verbatim in NOTICE.upstream.
+The extracted release adds a standalone C++ build, changes no analyzer
+source file, and includes tests run on synthetic audio only.
